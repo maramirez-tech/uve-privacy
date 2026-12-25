@@ -39,6 +39,16 @@
 <p>Las dos funciones vienen apagadas. Si activas la detección de caídas, UVE usa los sensores del móvil durante la ruta. Ante una posible caída avisa a tu grupo y le envía tu posición.</p>
 <p>Si además activas los SMS, tu móvil envía a tus contactos de emergencia tu nombre, tu posición y la hora, sin datos médicos. Los SMS no van cifrados y los gestiona tu operadora. UVE no lee tus mensajes. Antes de añadir a alguien como contacto, pídele permiso.</p>
 
+<h2>Cómo se cifra cada cosa</h2>
+<ul>
+<li><b>Ficha médica y contactos de emergencia:</b> guardados en tu móvil con AES-128-GCM. La clave la protege el almacén de claves de Android.</li>
+<li><b>Voz:</b> DTLS-SRTP, de un móvil a otro.</li>
+<li><b>Foto, posiciones y avisos al grupo:</b> DTLS, de un móvil a otro.</li>
+<li><b>Datos de la sala en Firebase:</b> TLS en el envío y AES-256 en los servidores de Google. No van cifrados de un móvil a otro: Maramsoft, como responsable, puede verlos.</li>
+</ul>
+<p>El resto de lo que se guarda en tu móvil (nombre, foto, grupos, rutas y registro de caídas) no lo cifra UVE. Está en la carpeta privada de la app, a la que las demás apps no tienen acceso.</p>
+<p>Los SMS no van cifrados. El QR médico tampoco: quien lo escanee puede leer lo que hayas puesto en él.</p>
+
 <h2>Permisos</h2>
 <ul>
 <li><b>Micrófono:</b> para hablar con tu grupo.</li>
