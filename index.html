@@ -23,6 +23,7 @@
 <script src="js/carretera.js" defer></script>
 <script src="js/mapa.js" defer></script>
 <script src="js/caida.js" defer></script>
+<script src="js/video.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -46,6 +47,7 @@
     <div class="go">
       <a class="btn" href="#ruta">Salir de ruta</a>
       <p class="soon">Próximamente en Google Play</p>
+      <a class="see" href="#video">Ver el vídeo</a>
     </div>
   </div>
 </section>
@@ -96,6 +98,20 @@
       <h3>Y la ruta, guardada</h3>
       <p>Al terminar te quedas con el recorrido y los kilómetros. En tu móvil, no en nuestra nube.</p>
     </div></article>
+  </div>
+</section>
+
+<section class="film" id="video" aria-labelledby="video-titulo">
+  <div class="wrap">
+    <h2 id="video-titulo">UVE en dos minutos y medio</h2>
+    <div class="film-box">
+      <video controls playsinline preload="none" poster="img/video.jpg" width="1280" height="720" aria-label="Vídeo explicativo de UVE, con subtítulos">
+        <source src="video/uve.mp4" type="video/mp4">
+      </video>
+      <button class="play" type="button" aria-label="Ver el vídeo" hidden></button>
+    </div>
+    <p>Lo que en el vídeo lleva el rótulo «Próximamente» todavía está en pruebas. No cuentes con ello en carretera.</p>
+    <p class="credit">Las voces de Ana, de Luis y de la app parten del corpus <a href="https://datashare.ed.ac.uk/handle/10283/574">Sharvard</a>, de V. Aubanel, M. L. García Lecumberri y M. Cooke, con licencia <a href="https://creativecommons.org/licenses/by/3.0/deed.es">CC BY 3.0</a>.</p>
   </div>
 </section>
 
