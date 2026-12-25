@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UVE · Rueda en grupo. Habla en ruta.</title>
+<meta name="description" content="UVE es la app de comunicación para moteros, con ayuda en caso de caída. Voz por el intercom del casco y todo el grupo en el mapa. Próximamente en Google Play.">
+<meta name="theme-color" content="#141026">
+<link rel="canonical" href="https://uve.maramsoft.es/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UVE">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://uve.maramsoft.es/">
+<meta property="og:title" content="UVE · Rueda en grupo. Habla en ruta.">
+<meta property="og:description" content="Voz por el intercom del casco y todo el grupo en el mapa.">
+<meta property="og:image" content="https://uve.maramsoft.es/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preload" href="fonts/Cabin-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="js/map-data.js" defer></script>
+<script src="js/carretera.js" defer></script>
+<script src="js/mapa.js" defer></script>
+<script src="js/caida.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <a class="brand" href="#inicio"><img src="img/logo.svg" width="44" height="44" alt="">UVE</a>
+  <nav aria-label="Principal">
+    <a href="#ruta">En ruta</a>
+    <a href="#caida">Si te caes</a>
+    <a href="#datos">Tus datos</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section class="hero" id="inicio" aria-labelledby="titular">
+  <canvas id="carretera" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <h1 id="titular">Rueda en grupo. <span>Habla en ruta.</span></h1>
+    <p>La app de comunicación para moteros, con ayuda en caso de caída. Os oís por el intercom del casco y os veis en el mapa.</p>
+    <div class="go">
+      <a class="btn" href="#ruta">Salir de ruta</a>
+      <p class="soon">Próximamente en Google Play</p>
+    </div>
+  </div>
+</section>
+
+<section class="ride" id="ruta" aria-labelledby="ruta-titulo">
+  <h2 class="sr" id="ruta-titulo">Una ruta con UVE por el Puerto del Pico</h2>
+  <div class="stage" aria-hidden="true">
+    <canvas id="mapa"></canvas>
+    <div class="panel bar">
+      <img src="img/logo.svg" width="40" height="40" alt="">
+      <div><b>Ruta Gredos</b><small>Sala K7P Q2M</small></div>
+      <div class="clock"><b id="reloj">10:04</b><small class="ok">INTERCOM OK</small></div>
+    </div>
+    <div class="panel speed"><b id="vel">0</b> km/h</div>
+    <div class="panel sheet">
+      <div class="says" id="habla"><i class="av" style="--c:#FF7A2F">JO</i><div><small>HABLANDO</small><b>José</b></div><span class="wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+      <small class="cap">GRUPO · 5</small>
+      <ul class="tiles" id="fichas">
+        <li data-r="jo"><i class="av" style="--c:#FF7A2F">JO</i><b>José</b><small></small></li>
+        <li data-r="lu"><i class="av" style="--c:#2F6BFF">LU</i><b>Luis</b><small></small></li>
+        <li data-r="an"><i class="av" style="--c:#2BB673">AN</i><b>Ana</b><small></small></li>
+        <li data-r="ra"><i class="av" style="--c:#FFB020">RA</i><b>Rafa</b><small></small></li>
+      </ul>
+    </div>
+    <p class="osm">© OpenStreetMap</p>
+  </div>
+
+  <div class="steps">
+    <article><div class="card">
+      <h3>Un código y en marcha</h3>
+      <p>Creas la sala y pasas el código por WhatsApp o de viva voz. Quien lo tiene, entra. Sin cuentas, sin correo y sin dar tu teléfono.</p>
+      <p class="code" aria-label="Código de ejemplo: K7P Q2M"><span>K</span><span>7</span><span>P</span><span>Q</span><span>2</span><span>M</span></p>
+    </div></article>
+    <article><div class="card">
+      <h3>Hablas y te oyen</h3>
+      <p>El micro se abre solo cuando hablas y se cierra cuando callas. Usa el Bluetooth de tu intercom, así que las manos siguen en el manillar.</p>
+    </div></article>
+    <article><div class="card">
+      <h3>Nadie se queda atrás sin que lo sepas</h3>
+      <p>Ves quién va delante, quién detrás y a qué distancia. Si a alguien se le va la cobertura, su marca lo dice.</p>
+    </div></article>
+    <article><div class="card">
+      <h3>Un aviso que suena en todos los móviles</h3>
+      <p>Mantén pulsado «Aviso al grupo». A los demás les suena, también con la pantalla apagada, y ven dónde estás.</p>
+      <div class="alert"><b>Ana ha avisado al grupo</b><small>a 600 m · hace 5 s</small></div>
+    </div></article>
+    <article><div class="card">
+      <h3>Y la ruta, guardada</h3>
+      <p>Al terminar te quedas con el recorrido y los kilómetros. En tu móvil, no en nuestra nube.</p>
+    </div></article>
+  </div>
+</section>
+
+<section class="fall" id="caida" aria-labelledby="caida-titulo">
+  <div class="wrap fall-grid">
+    <div>
+      <h2 id="caida-titulo">Si te caes, UVE pregunta primero</h2>
+      <p class="lead">Suena una sirena y tienes 45 segundos para contestar. Si pides ayuda o no respondes, avisa a tu grupo con tu posición.</p>
+      <ul class="facts">
+        <li><b>Está en pruebas.</b> Todavía no la hemos validado en carretera y puede fallar.</li>
+        <li><b>La activas tú.</b> Viene apagada y solo funciona durante la ruta.</li>
+        <li><b>No llama al 112.</b> Te deja el botón a mano para que llames tú.</li>
+        <li><b>También por SMS, si quieres.</b> Tu móvil puede escribir a tus contactos de emergencia. Se activa aparte.</li>
+      </ul>
+    </div>
+    <div class="sim">
+      <div class="phone" id="sim" data-s="ruta">
+        <div class="scr" data-v="ruta">
+          <p class="big">En ruta</p>
+          <p>Pruébalo aquí. No suena y no avisa a nadie.</p>
+          <button class="btn" type="button" data-go="pregunta">Simular una caída</button>
+        </div>
+        <div class="scr" data-v="pregunta" hidden>
+          <p class="big">¿Estás bien?</p>
+          <p>Parece que te has caído.</p>
+          <p class="count" id="cuenta">45</p>
+          <button class="b ok" type="button" data-go="bien">Estoy bien</button>
+          <button class="b help" type="button" data-go="ayuda">Necesito ayuda</button>
+          <p class="note">Aquí la cuenta va más deprisa.</p>
+        </div>
+        <div class="scr red" data-v="ayuda" hidden>
+          <p class="big">Has pedido ayuda</p>
+          <span class="b white">Llamar al 112</span>
+          <span class="b dark">Ver ficha médica</span>
+          <button class="b ok" type="button" data-go="bien">Estoy bien</button>
+        </div>
+        <div class="scr red" data-v="nada" hidden>
+          <p class="big">No has contestado</p>
+          <span class="b white">Llamar al 112</span>
+          <span class="b dark">Ver ficha médica</span>
+          <button class="b ok" type="button" data-go="bien">Estoy bien</button>
+        </div>
+        <div class="scr" data-v="bien" hidden>
+          <p class="big">Menos mal</p>
+          <p>Tu grupo también lo sabe.</p>
+          <button class="btn" type="button" data-go="ruta">Volver a empezar</button>
+        </div>
+      </div>
+      <div class="gets" role="status" id="recibe"><small>EN EL MÓVIL DE TU GRUPO</small><b>Todo tranquilo</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="med" aria-labelledby="med-titulo">
+  <div class="wrap med-grid">
+    <figure class="sticker">
+      <figcaption>FICHA MÉDICA · EJEMPLO</figcaption>
+      <img src="img/qr-ejemplo.svg" width="300" height="300" alt="Código QR de ejemplo con una ficha médica inventada" loading="lazy">
+      <p><b>Lola Ejemplo · 0+</b><br>Se lee con cualquier cámara, sin internet</p>
+    </figure>
+    <div>
+      <h2 id="med-titulo">Tu ficha médica, pegada al casco</h2>
+      <p class="lead">Alergias, medicación, grupo sanguíneo y a quién llamar. UVE lo mete en un QR que puedes imprimir como pegatina, y los sanitarios lo leen sin tener la app.</p>
+      <p>Hay una para ti y otra para quien llevas detrás. Se guardan cifradas y solo en tu móvil. Escanea esta: es inventada.</p>
+    </div>
+  </div>
+</section>
+
+<section class="data" id="datos" aria-labelledby="datos-titulo">
+  <div class="wrap">
+    <h2 id="datos-titulo">Lo que pasa en la ruta se queda en la ruta</h2>
+    <dl>
+      <div><dt>Tu voz</dt><dd>Va cifrada de móvil a móvil. No se graba nunca.</dd></div>
+      <div><dt>Tu posición</dt><dd>La ven los de tu sala mientras rodáis. Va directa a sus móviles y no la guardamos.</dd></div>
+      <div><dt>Tu ficha médica</dt><dd>Cifrada, en tu móvil. No la subimos a ningún sitio.</dd></div>
+      <div><dt>Tu nombre</dt><dd>Vale un apodo. Se borra del servidor cuando sales de la sala.</dd></div>
+      <div><dt>Publicidad y rastreadores</dt><dd>Ninguno.</dd></div>
+    </dl>
+    <p><a class="link" href="privacidad/">Leer la política de privacidad</a></p>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="faq-titulo">
+  <div class="wrap faq-grid">
+    <h2 id="faq-titulo">Antes de arrancar</h2>
+    <div>
+      <details><summary>¿Cuándo sale?</summary><p>Estamos probándola. Saldrá en Google Play, para Android. Aún no hay fecha.</p></details>
+      <details><summary>¿Tengo que tener la misma marca de intercom que los demás?</summary><p>No. Cada uno conecta el suyo a su móvil por Bluetooth, y son los móviles los que se hablan.</p></details>
+      <details><summary>¿Cuántos podemos ir?</summary><p>Hasta 15 en la misma sala, todos en el mapa. De momento, la voz es para los 5 primeros que entran.</p></details>
+      <details><summary>¿Funciona sin cobertura?</summary><p>No del todo. La voz, los avisos y ver a los demás necesitan datos móviles. Cuando vuelve la cobertura, UVE se conecta de nuevo.</p></details>
+      <details><summary>¿Sustituye al 112?</summary><p>No. UVE no es un sistema de seguridad ni de emergencias. Si hay un accidente, llama al 112.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="end" aria-labelledby="fin-titulo">
+  <img src="img/logo.svg" width="168" height="168" alt="" loading="lazy">
+  <h2 id="fin-titulo">Nos vemos en la carretera</h2>
+  <p>Próximamente en Google Play</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="warn">UVE es una app de comunicación para moteros con ayuda en caso de caída. No es un sistema de seguridad ni de emergencias, y no sustituye al 112. La voz, el mapa, los avisos y la detección de caídas pueden fallar: dependen del móvil, la batería y la cobertura. No manipules el móvil mientras conduces.</p>
+    <p><a href="privacidad/">Privacidad</a> <a href="mailto:maramsoft.dev@outlook.com">Contacto</a> <a href="https://maramsoft.es/">Maramsoft</a></p>
+    <p class="osm-credit">Mapa: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></p>
+  </div>
+</footer>
+</body>
+</html>

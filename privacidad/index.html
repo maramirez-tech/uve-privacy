@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · UVE</title>
+<meta name="description" content="Qué datos usa UVE, dónde se quedan y cómo borrarlos.">
+<meta name="theme-color" content="#141026">
+<link rel="canonical" href="https://uve.maramsoft.es/privacidad/">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="doc">
+<header class="top"><a class="brand" href="../"><img src="../img/logo.svg" width="44" height="44" alt="">UVE</a></header>
+<main>
+<h1>Política de privacidad de UVE</h1>
+<p>En vigor desde el 25 de diciembre de 2026. Responsable: Maramsoft. Contacto: <a href="mailto:maramsoft.dev@outlook.com">maramsoft.dev@outlook.com</a>.</p>
+<p>UVE está en pruebas y todavía no se ha publicado en Google Play. No tiene cuentas, publicidad ni analítica.</p>
+
+<h2>Lo que se queda en tu móvil</h2>
+<ul>
+<li><b>Tu nombre o apodo y tu foto</b>, si pones una. La foto solo la reciben los móviles de tu sala.</li>
+<li><b>Tus grupos y tus rutas guardadas.</b></li>
+<li><b>Tu ficha médica</b> y la de tu pasajero, con los contactos de emergencia. Se guardan cifradas. UVE no pide el DNI.</li>
+<li><b>El registro de caídas</b>, sin tu posición. Solo sale del móvil si lo compartes tú.</li>
+<li><b>La fecha en que aceptaste el aviso de seguridad</b> y el texto que aceptaste.</li>
+</ul>
+<p>Si borras la app, se borra todo esto. La app no entra en la copia de seguridad de Android.</p>
+
+<h2>Lo que pasa por un servidor</h2>
+<p>Para que los móviles de una sala se encuentren usamos Firebase, de Google. Mientras dura la ruta guarda el código y el nombre de la sala, una clave del grupo, el apodo y el color de cada motero, la hora a la que entró, un identificador anónimo y los datos técnicos para conectar los móviles. Tu apodo se borra al salir, y la sala, cuando sale el último. Si un móvil se apaga a mitad de ruta, el código deja de valer a las 12 horas.</p>
+<p>Los mapas y la conexión entre móviles usan también servidores de Cloudflare, y algunas letras del mapa se descargan de GitHub. Como en cualquier conexión a internet, Google, Cloudflare y GitHub reciben la dirección IP de tu móvil.</p>
+
+<h2>Voz, posición y avisos</h2>
+<p>Van cifrados de un móvil a otro. Cuando la operadora no permite la conexión directa, pasan por un servidor de Cloudflare que los reenvía sin poder leerlos. La voz no se graba. Las posiciones no se guardan en ningún servidor.</p>
+<p>Al conectarse directamente, los móviles de una sala pueden conocer la dirección IP de los demás. Comparte el código solo con gente de confianza.</p>
+
+<h2>Detección de caídas y SMS</h2>
+<p>Las dos funciones vienen apagadas. Si activas la detección de caídas, UVE usa los sensores del móvil durante la ruta. Ante una posible caída avisa a tu grupo y le envía tu posición.</p>
+<p>Si además activas los SMS, tu móvil envía a tus contactos de emergencia tu nombre, tu posición y la hora, sin datos médicos. Los SMS no van cifrados y los gestiona tu operadora. UVE no lee tus mensajes. Antes de añadir a alguien como contacto, pídele permiso.</p>
+
+<h2>Permisos</h2>
+<ul>
+<li><b>Micrófono:</b> para hablar con tu grupo.</li>
+<li><b>Ubicación:</b> para el mapa, la velocidad y las distancias, durante la ruta.</li>
+<li><b>Dispositivos cercanos:</b> para usar el intercom por Bluetooth.</li>
+<li><b>Teléfono:</b> para cerrar tu micro al grupo si te llaman. No lee el número.</li>
+<li><b>Notificaciones:</b> para el aviso fijo de ruta y las alertas.</li>
+<li><b>SMS:</b> solo si activas los SMS por caída.</li>
+</ul>
+<p>Puedes negar cualquiera de ellos o quitarlo después en los ajustes de Android.</p>
+
+<h2>Tus derechos</h2>
+<p>Puedes pedir acceso a tus datos, corregirlos o borrarlos escribiendo a la dirección de contacto. Casi todo está solo en tu móvil, así que puedes verlo y borrarlo tú desde la app. También puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es/">aepd.es</a>).</p>
+
+<h2>Esta web</h2>
+<p>No usa cookies ni analítica. Está alojada en GitHub Pages, que recibe la dirección IP de quien la visita.</p>
+
+<h2>Cambios</h2>
+<p>Si cambia algo, lo publicaremos aquí con la nueva fecha.</p>
+</main>
+<footer><div class="wrap"><p><a href="../">Volver a UVE</a> <a href="https://maramsoft.es/">Maramsoft</a></p></div></footer>
+</body>
+</html>
