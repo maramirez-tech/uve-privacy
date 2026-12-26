@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://uve.maramsoft.es/</loc></url>
-<url><loc>https://uve.maramsoft.es/privacidad/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://uve.maramsoft.es/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://uve.maramsoft.es/img/video-1080.jpg</video:thumbnail_loc>
+      <video:title>UVE en dos minutos y medio</video:title>
+      <video:description>Vídeo explicativo de UVE, la app de comunicación para moteros: voz por el intercom del casco, el grupo en el mapa y ayuda en caso de caída (próximamente).</video:description>
+      <video:content_loc>https://uve.maramsoft.es/video/uve-1080.mp4</video:content_loc>
+      <video:duration>148</video:duration>
+      <video:publication_date>2026-12-26</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://uve.maramsoft.es/privacidad/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
 </urlset>
